@@ -1,0 +1,24 @@
+.upper-container {
+  width: 100%;
+  .video-container {
+    margin-left: 14%;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    align-items: center;
+    .user-feed-video {
+      width: 200px;
+
+      border-radius: 20px;
+    }
+    button {
+      padding: 0.7rem 1rem;
+    }
+  }
+
+  h2 {
+    margin-left: 14%;
+    color: white;
+  }
+}

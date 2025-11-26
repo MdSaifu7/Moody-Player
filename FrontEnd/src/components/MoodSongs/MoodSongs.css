@@ -1,0 +1,27 @@
+.songs-container {
+  display: flex;
+  flex-direction: column;
+  width: 70%;
+  gap: 15px;
+  padding-right: 30px;
+}
+.songs-container .song {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  color: white;
+  align-items: center;
+}
+.songs-container .song .song-body {
+  display: flex;
+  flex-basis: 70%;
+  justify-content: space-around;
+  gap: 5px;
+  align-items: center;
+}
+.songs-container .song .icon-container {
+  display: flex;
+  font-size: 24px;
+  justify-content: center;
+  margin-right: 30px;
+}/*# sourceMappingURL=MoodSongs.css.map */
